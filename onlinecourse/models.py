@@ -7,7 +7,7 @@ except Exception:
     sys.exit()
 
 from django.conf import settings
-import uuid
+import uuid 
 
 
 # Instructor model
